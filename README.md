@@ -1,10 +1,30 @@
-# HTML Chart
+# Canvas Chart Playground
 
-### RAW Canvas Chart using Core Javascript and HTML only.
+[Open the live demo](https://zaqxen.github.io/Chart/)
 
-> Note: JQuery is not used and CDN here are just for containers, actual chart never used any third-party plugin like Google Chart or ChartJS
+Explore six months of data in four linked charts built with HTML Canvas and plain JavaScript. The dashboard adapts to your screen and draws at your display’s pixel density.
 
-I have also created a separated script for each in any cases you only require only one.
+[![Store sales dashboard showing monthly orders, online orders, each month’s share of orders, and online versus in-store sales](Sample_Preview.png)](https://zaqxen.github.io/Chart/)
+
+## Try the playground
+
+1. Choose **Store sales**, **Web traffic**, or **Music streams** from the menu.
+2. Select **Randomize** to generate new values for the current example.
+3. Select **Edit data** and enter whole numbers from 0 to 9,999. The charts update as you type. Choose **Done** to keep your edits, **Cancel** to undo them, or **Reset example** to restore the original values.
+
+The line chart shows monthly totals. The column chart shows the first series, the doughnut shows each month’s share of the six-month total, and the grouped columns compare both series.
+
+You can switch examples without losing your edits. Reloading the page restores all sample data.
+
+## Run locally
+
+Download or clone the repository and open [index.html](index.html) in a browser. No installation or build step is required.
+
+The dashboard uses [charts.js](js/charts.js) for rendering and [playground.js](js/playground.js) for sample data and controls.
+
+## Standalone charts
+
+To use a single chart independently, choose the [line](lineChartScript.js), [column](barChartScript.js), [grouped column](barChartMultiScript.js), or [pie](pieChartScript.js) script.
 
 ### Pie chart
 
@@ -12,9 +32,7 @@ Open [Pie_Chart.html](Pie_Chart.html) for a working example using [pieChartScrip
 
 The pie chart now displays each category as a percentage of the total and draws a full circle for a single positive value. Small slices show their percentages in the legend only. If no positive values are available, the chart displays "No data".
 
-![Sample Screenshot](/Sample_Preview.png "Preview")
-
-Few Colour Palettes to match your preference
+## Colour palettes for standalone charts
 
 - Bright ```var Palettes = new Array("#008000", "#0000FF", "#800080", "#00FF00", "#FF00FF", "#008080", "#FFFF00", "#808080", "#00FFFF", "#000080", "#800000", "#FF0000", "#808000", "#C0C0C0", "#FF6347", "#FFE4B5")```  
 - Grayscale ```var Palettes = new Array("#C8C8C8", "#BDBDBD", "#B2B2B2", "#A7A7A7", "#9C9C9C", "#919191", "#868686", "#7B7B7B", "#707070", "#656565", "#5A5A5A", "#4F4F4F", "#444444", "#393939", "#2E2E2E", "#232323")```  
