@@ -6,7 +6,11 @@
 
 I have also created a separated script for each in any cases you only require only one.
 
-We have some bug on the Pie Chart which I'm fully aware feel free to fix, fork, download and improve this project
+### Pie chart
+
+Open [Pie_Chart.html](Pie_Chart.html) for a working example using [pieChartScript.js](pieChartScript.js).
+
+The pie chart now displays each category as a percentage of the total and draws a full circle for a single positive value. Small slices show their percentages in the legend only. If no positive values are available, the chart displays "No data".
 
 ![Sample Screenshot](/Sample_Preview.png "Preview")
 
